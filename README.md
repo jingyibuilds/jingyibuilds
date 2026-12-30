@@ -3,12 +3,7 @@
 I learn about AI by building with it in real projects, and I keep what actually works.
 
 **Things I've built**
-- [Rubber Duck](https://github.com/jingyibuilds/rubber-duck): a small skill for thinking out loud with AI. Dump a messy idea and get back one short map that keeps to your question and doesn't just agree with you.
 - [forthree](https://github.com/jingyibuilds/forthree): a school of one. An app for learning practical CS, built around learning that becomes yours.
-- [Claude Code Power Setup](https://github.com/jingyibuilds/claude-code-power-setup): custom skills, hooks, and a four-file setup that keeps Claude Code's instructions from drifting.
+- [Claude Code Power Setup](https://github.com/jingyibuilds/claude-code-power-setup): custom skills, hooks, and a four-file setup that keeps Claude Code's instructions from drifting (probably not that useful anymore with later model development)
 
-**Writing**
-- [AI for the Vast Majority](https://jingyithoughts.substack.com): a bilingual Substack on AI and everyday life.
-
-
-Data scientist by training. Builder by instinct. Everything here is a side project, built because I'm curious, not because someone asked me to.
+Everything here is as side project, for exploration, for fun, for learning. 
